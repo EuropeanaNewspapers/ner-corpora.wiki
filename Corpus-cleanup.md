@@ -4,7 +4,7 @@
 This is the simple, yet cumbersome, approach that I've been following so far. There are probably many better, more automated, or different ways to do this, or ones that fit better to your way of working. Suggestions for improvements to this workflow are therefore very welcome!*
 
 ### Background
-Due to the way the above corpora were initially constructed, some additional cleanup is required to really leverage the full potential of the data. Below is a list of known issues with the data, and how to rectify them.
+Due to the way the corpora were initially constructed, some additional cleanup is required to really leverage the full potential of the data. Below is a list of known issues with the data, and how to rectify them.
 * [Metadata](https://github.com/EuropeanaNewspapers/ner-corpora/wiki/Corpus-cleanup#metadata)
 * [OCR errors](https://github.com/EuropeanaNewspapers/ner-corpora/wiki/Corpus-cleanup#ocr-errors)
 * [Sentence splits](https://github.com/EuropeanaNewspapers/ner-corpora/wiki/Corpus-cleanup#sentence-splits)
