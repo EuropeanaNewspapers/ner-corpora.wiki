@@ -81,12 +81,12 @@ Take particular care to retain any existing NER tags when removing the hyphens!
 
 Before:
 ```
-Schrift- POS O
-steller POS O
+Deutsch- POS B-LOC
+land POS I-LOC
 ```
 After:
 ```
-Schriftsteller POS O
+Deutschland POS B-LOC
 ```
 
 ### Missing named entity tags
