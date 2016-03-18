@@ -123,7 +123,7 @@ anwesend. POS O
 
 ### Punctuation
 
-The BIO files contain punctuation in the same line as the words/tokens. Not sure yet whether this will have to be split up?
+Currently, the BIO files contain punctuation in the same line as the words/tokens. Following the [CoNLL task standards](http://www.cnts.ua.ac.be/conll2003/ner/), this should be split into separate lines.
 
 Before:
 ```
