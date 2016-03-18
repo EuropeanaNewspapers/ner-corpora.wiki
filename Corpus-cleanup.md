@@ -13,6 +13,7 @@ Due to the way the above corpora were initially constructed, some additional cle
 * [Punctuation](https://github.com/EuropeanaNewspapers/ner-corpora/wiki/Corpus-cleanup#punctuation)
 
 If you care to help out, please [fork this repository](https://help.github.com/articles/fork-a-repo/), and [issue a pull request](https://help.github.com/articles/using-pull-requests/) for any changes made!
+You can keep informed about the [progress being made](https://github.com/EuropeanaNewspapers/ner-corpora/wiki/Corpus-cleanup:-progress-tracker) too.
 
 ### Metadata
 There is absolutely zero metadata in the BIO files. Yet, it would be very helpful to know the titles, issues, dates of publication etc. of the source articles that the BIO files were derived from. Even better would be a mapping of tokens in the BIO file to the digital presentation of the newspaper page. For this, I've come up with a [Markdown sheet for each BIO file](https://github.com/EuropeanaNewspapers/ner-corpora/blob/master/enp_nl.bio/enp_nl.md), currently having the following format:
