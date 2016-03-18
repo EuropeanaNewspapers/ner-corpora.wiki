@@ -14,3 +14,11 @@ This page allows tracking the progress of the [corpus cleanup](https://github.co
 
 ### [Punctuation](https://github.com/EuropeanaNewspapers/ner-corpora/wiki/Corpus-cleanup#punctuation)
 
+* ~~enp_fr.bio~~
+
+### Other
+
+* ~~replace B/I-LIEU with B/I-LOC and B/I-PERS with B/I-PER in French corpus~~
+* ~~harmonize files and directories~~
+* ~~remove unnecessary 'POS' tags (reduces file size considerably)~~
+* ~~remove metadata noise and empty files (0 bytes)~~
