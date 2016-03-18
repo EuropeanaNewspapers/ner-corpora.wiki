@@ -42,11 +42,11 @@ It is VERY important NOT to correct any historical spelling variation (i.e. norm
 
 Before:
 ```
-SchriftftelIer POS O
+SchriftftelIer O
 ```
 After:
 ```
-Schriftsteller POS O
+Schriftsteller O
 ```
 
 ### Sentence splits
@@ -57,38 +57,38 @@ Thus, whenever you encounter that parts of a sentence from the newspaper text ar
 
 Before:
 ```
-Guiseppe POS B-PER
-Guardini POS I-BER
-war POS O
-ebenfalls POS O
-anwesend. POS O
+Guiseppe B-PER
+Guardini I-BER
+war O
+ebenfalls O
+anwesend. O
 ```
 After:
 ```
-Der POS O
-Auftraggeber, POS O
-Dr. POS O
-Guiseppe POS B-PER
-Guardini POS I-BER
-war POS O
-ebenfalls POS O
-anwesend. POS O
+Der O
+Auftraggeber, O
+Dr. O
+Guiseppe B-PER
+Guardini I-BER
+war O
+ebenfalls O
+anwesend. O
 ```
 
 ### Hyphenation
 
 While NER systems and parsers have some mechanism to deal with hyphens, it increases complexity of the training, and in some cases even requires additional pre-processing. It is therefore desirable to remove any hyphenation from the BIO file, even in cases where the hyphens were in the original text. 
 
-Take particular care to retain any existing NER tags when removing the hyphens!
+Take particular care to update the NER tags when required after removing the hyphens!
 
 Before:
 ```
-Deutsch- POS B-LOC
-land POS I-LOC
+Deutsch- B-LOC
+land I-LOC
 ```
 After:
 ```
-Deutschland POS B-LOC
+Deutschland B-LOC
 ```
 
 ### Missing named entity tags
@@ -97,29 +97,29 @@ While the texts were carefully annotated, only one run by one annotator per text
 
 Before:
 ```
-Der POS O
-Auftraggeber, POS O
-Dr. POS O
-Guiseppe POS B-PER
-Guardini POS O
-war POS O
-ebenfalls POS O
-in POS O
-Rom POS O
-anwesend. POS O
+Der O
+Auftraggeber, O
+Dr. O
+Guiseppe B-PER
+Guardini O
+war O
+ebenfalls O
+in O
+Rom O
+anwesend. O
 ```
 After:
 ```
-Der POS O
-Auftraggeber, POS O
-Dr. POS O
-Guiseppe POS B-PER
-Guardini POS I-PER
-war POS O
-ebenfalls POS O
-in POS O
-Rom POS B-LOC
-anwesend. POS O
+Der O
+Auftraggeber, O
+Dr. O
+Guiseppe B-PER
+Guardini I-PER
+war O
+ebenfalls O
+in O
+Rom B-LOC
+anwesend. O
 ```
 
 ### Punctuation
@@ -128,10 +128,10 @@ Currently, the BIO files contain punctuation in the same line as the words/token
 
 Before:
 ```
-beendet. POS O
+beendet. O
 ```
 After:
 ```
-beendet POS O
-. POS O
+beendet O
+. O
 ```
