@@ -10,6 +10,7 @@ Due to the way the above corpora were initially constructed, some additional cle
 * [Sentence splits](https://github.com/EuropeanaNewspapers/ner-corpora/wiki/Corpus-cleanup#sentence-splits)
 * [Hyphenation](https://github.com/EuropeanaNewspapers/ner-corpora/wiki/Corpus-cleanup#hyphenation)
 * [Missing named entity tags](https://github.com/EuropeanaNewspapers/ner-corpora/wiki/Corpus-cleanup#missing-named-entity-tags)
+* [Punctuation](https://github.com/EuropeanaNewspapers/ner-corpora/wiki/Corpus-cleanup#punctuation)
 
 If you care to help out, please [fork this repository](https://help.github.com/articles/fork-a-repo/), and [issue a pull request](https://help.github.com/articles/using-pull-requests/) for any changes made!
 
@@ -120,4 +121,16 @@ Rom POS B-LOC
 anwesend. POS O
 ```
 
+### Punctuation
 
+The BIO files contain punctuation in the same line as the words/tokens. Not sure yet whether this will have to be split up?
+
+Before:
+```
+beendet. POS O
+```
+After:
+```
+beendet POS O
+. POS O
+```
