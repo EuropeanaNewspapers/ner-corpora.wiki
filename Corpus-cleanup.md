@@ -81,4 +81,33 @@ Schriftsteller POS O
 
 ### Missing named entity tags
 
+While the texts were carefully annotated, only one run by one annotator per text was done. So there can be named entities in the BIO files which are either a) not tagged at all, or b) tagged, but with the wrong category or c) only partially tagged. In those cases, the missing NER tags must be added.
+
+Before:
+```
+Der POS O
+Auftraggeber, POS O
+Dr. POS O
+Guiseppe POS B-PER
+Guardini POS O
+war POS O
+ebenfalls POS O
+in POS O
+Rom POS O
+anwesend. POS O
+```
+After:
+```
+Der POS O
+Auftraggeber, POS O
+Dr. POS O
+Guiseppe POS B-PER
+Guardini POS I-PER
+war POS O
+ebenfalls POS O
+in POS O
+Rom POS B-LOC
+anwesend. POS O
+```
+
 
