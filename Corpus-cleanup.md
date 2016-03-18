@@ -38,7 +38,7 @@ To produce this metadata, the following steps are required:
 
 The text is full of OCR errors. To make optimal use of the BIO files, any OCR errors within should be corrected. For this, it is easiest to go through the BIO file line by line with the digital facsimile of the newspaper page next to it, and correct any OCR errors in the BIO file. 
 
-It is VERY important NOT to correct any historical spelling variation (i.e. normalization), but only to transcribe what can be really seen on the newspaper page (even in case the printer made a typo)! 
+It is VERY important NOT to correct any historical spelling variation (i.e. normalization), but only to transcribe what can be really seen on the newspaper page! 
 
 Before:
 ```
