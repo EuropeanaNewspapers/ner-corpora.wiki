@@ -3,6 +3,14 @@
 *Caveat:   
 This is the simple, yet cumbersome, approach that I've been following so far. There are probably many better, more automated, or different ways to do this, or ones that fit better to your way of working. Suggestions for improvements to this workflow are therefore very welcome!*
 
+### Background
+Due to the way the above corpora were initially constructed, some additional cleanup is required to really leverage the full potential of the data. Below is a list of known issues with the data, and how to rectify them.
+* [Metadata](https://github.com/EuropeanaNewspapers/ner-corpora/wiki/Corpus-cleanup/_edit#metadata)
+* [OCR errors](https://github.com/EuropeanaNewspapers/ner-corpora/wiki/Corpus-cleanup#ocr-errors)
+* [Sentence splits](https://github.com/EuropeanaNewspapers/ner-corpora/wiki/Corpus-cleanup#sentence-splits)
+* [Hyphenation](https://github.com/EuropeanaNewspapers/ner-corpora/wiki/Corpus-cleanup#hyphenation)
+* [Missing named entity tags](https://github.com/EuropeanaNewspapers/ner-corpora/wiki/Corpus-cleanup#missing-named-entity-tags)
+
 ### Metadata
 There is absolutely zero metadata in the BIO files. Yet, it would be very helpful to know the titles, issues, dates of publication etc. of the source articles that the BIO files were derived from. Even better would be a mapping of tokens in the BIO file to the digital presentation of the newspaper page. For this, I've come up with a [Markdown sheet for each BIO file](https://github.com/EuropeanaNewspapers/ner-corpora/blob/master/enp_nl.bio/enp_nl.md), currently having the following format:
 ```
