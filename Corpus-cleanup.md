@@ -24,9 +24,60 @@ To produce this metadata, the following steps are required:
 
 ### OCR errors
 
+The text is full of OCR errors. To make optimal use of the BIO files, any OCR errors within should be corrected. For this, it is easiest to go through the BIO file line by line with the digital facsimile of the newspaper page next to it, and correct any OCR errors in the BIO file. 
+
+It is VERY important NOT to correct any historical spelling variation (i.e. normalization), but only to transcribe what can be really seen on the newspaper page (even in case the printer made a typo)! 
+
+Before:
+```
+SchriftftelIer POS O
+```
+After:
+```
+Schriftsteller POS O
+```
+
 ### Sentence splits
 
+In order to optimize the performance of the classifier, in the initial testing, sentences with many OCR errors, but few or none named entities, were stripped from the BIO file. Unfortunately, since a rather simple procedure has been used for filtering the sentences (basically splitting up sentences whenever a full-stop is encountered), this had the negative side-effect that in some cases parts of a sentence are missing (when a full-stop is encountered within a sentence, e.g. due to abbreviations). Many NER systems use sentence position of a named entity as a feature in the training, which is why it is important to have full sentences in the BIO file.
+
+Thus, whenever you encounter that parts of a sentence from the newspaper text are indeed missing in the BIO file, complete the sentence by adding the missing words to the BIO file, one per line, followed by the corresponding NER tags. 
+
+Before:
+```
+Guiseppe POS B-PER
+Guardini POS I-BER
+war POS O
+ebenfalls POS O
+anwesend. POS O
+```
+After:
+```
+Der POS O
+Auftraggeber, POS O
+Dr. POS O
+Guiseppe POS B-PER
+Guardini POS I-BER
+war POS O
+ebenfalls POS O
+anwesend. POS O
+```
+
 ### Hyphenation
+
+While NER systems and parsers have some mechanism to deal with hyphens, it increases complexity of the training, and in some cases even requires additional pre-processing. It is therefore desirable to remove any hyphenation from the BIO file, even in cases where the hyphens were in the original text. 
+
+Take particular care to retain any existing NER tags when removing the hyphens!
+
+Before:
+```
+Schrift- POS O
+steller POS O
+```
+After:
+```
+Schriftsteller POS O
+```
 
 ### Missing named entity tags
 
