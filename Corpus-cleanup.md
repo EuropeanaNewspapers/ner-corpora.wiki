@@ -47,7 +47,7 @@ Schriftsteller POS O
 
 ### Sentence splits
 
-In order to optimize the performance of the classifier, in the initial testing, sentences with many OCR errors, but few or none named entities, were stripped from the BIO file. Unfortunately, since a rather simple procedure has been used for filtering the sentences (basically splitting up sentences whenever a full-stop is encountered), this had the negative side-effect that in some cases parts of a sentence are missing (when a full-stop is encountered within a sentence, e.g. due to abbreviations). Many NER systems use sentence position of a named entity as a feature in the training, which is why it is important to have full sentences in the BIO file.
+In order to optimize the performance of the classifier, in the initial testing, sentences with many OCR errors, but few or none named entities, were stripped from the BIO file. Unfortunately, since a rather simple procedure has been used for filtering the sentences (basically splitting up sentences whenever a full-stop is encountered), this had the negative side-effect that in some cases parts of a sentence are now missing in the BIO file (when a full-stop is encountered within a sentence, e.g. due to abbreviations). Many NER systems use sentence position of a named entity as a feature in the training, which is why it is important to have full sentences in the BIO file.
 
 Thus, whenever you encounter that parts of a sentence from the newspaper text are indeed missing in the BIO file, complete the sentence by adding the missing words to the BIO file, one per line, followed by the corresponding NER tags. 
 
