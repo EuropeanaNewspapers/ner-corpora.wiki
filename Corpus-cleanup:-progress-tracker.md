@@ -18,6 +18,7 @@ This page allows tracking the progress of the [corpus cleanup](https://github.co
 
 ### Other
 
+* fix use of B-/I- in compliance with CoNLL conventions
 * ~~replace B/I-LIEU with B/I-LOC and B/I-PERS with B/I-PER in French corpus~~
 * ~~harmonize files and directories~~
 * ~~remove unnecessary 'POS' tags (reduces file size considerably)~~
