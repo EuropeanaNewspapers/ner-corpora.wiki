@@ -30,15 +30,15 @@ To produce this metadata, the following steps are required:
 
 2. Once the correct title and issue have been located in the TEL portal (double check the context to make sure you're really on the right page), the newspaper title and date of issue can be derived from there. 
 
-3. The link "[See Original at Library...](http://dza.tessmann.it/tessmannPortal/Zeitungsarchiv/Tagesausgabe/Zeitung/1/12.02.1926)" on the top left provides the URL of the newspaper holding library. 
+3. The link "[See Original at Library...](http://dza.tessmann.it/tessmannPortal/Zeitungsarchiv/Tagesausgabe/Zeitung/1/12.02.1926)" on the top left provides the URL to the newspaper holding library's digital portal. Additional options or metadata may be available there. 
 
-4. Finally, at the bottom center of the page, the link "[Cite this page](http://www.theeuropeanlibrary.org/tel4/newspapers/cite?title=Meraner+Zeitung&page=4&harvard=Meraner+Zeitung%2C+1926.+%28s.l.%29%3A+%28s.n.%29&date=12+February+1926&url=http%3A%2F%2Fwww.theeuropeanlibrary.org%2Ftel4%2Fnewspapers%2Fissue%2F3000059005407%3Fpage%3D5%26back%3Dhttp%25253A%25252F%25252Fwww.theeuropeanlibrary.org%25252Ftel4%25252Fnewspapers%25252Fsearch%25253Fquery%25253D%25252522Denkmal%25252BCesare%25252BBattistis%25252522&publisher=Te%C3%9Fmann+Library)"  will open a pop-up box with unique URLs for the page in the TEL portal. The link we are interested in is the topmost, called "Page identifier". Some tailoring of the URL provided here is needed: everything after the page number ("?page=X") should be stripped, so that you end up with something like this "[http://www.theeuropeanlibrary.org/tel4/newspapers/issue/3000059005407?page=5]( http://www.theeuropeanlibrary.org/tel4/newspapers/issue/3000059005407?page=5 )". 
+4. Finally, at the bottom center of the page, the link "[Cite this page](http://www.theeuropeanlibrary.org/tel4/newspapers/cite?title=Meraner+Zeitung&page=4&harvard=Meraner+Zeitung%2C+1926.+%28s.l.%29%3A+%28s.n.%29&date=12+February+1926&url=http%3A%2F%2Fwww.theeuropeanlibrary.org%2Ftel4%2Fnewspapers%2Fissue%2F3000059005407%3Fpage%3D5%26back%3Dhttp%25253A%25252F%25252Fwww.theeuropeanlibrary.org%25252Ftel4%25252Fnewspapers%25252Fsearch%25253Fquery%25253D%25252522Denkmal%25252BCesare%25252BBattistis%25252522&publisher=Te%C3%9Fmann+Library)"  will open a pop-up box with unique URLs for the page in the TEL portal. The link we are interested in is called "Page identifier". Some tailoring of the URL provided here is needed: everything following the page number ("?page=X") should be stripped, so that you end up with something like this "[http://www.theeuropeanlibrary.org/tel4/newspapers/issue/3000059005407?page=5]( http://www.theeuropeanlibrary.org/tel4/newspapers/issue/3000059005407?page=5 )". 
 
 ### OCR errors
 
 The text is full of OCR errors. To make optimal use of the BIO files, any OCR errors within should be corrected. For this, it is easiest to go through the BIO file line by line with the digital facsimile of the newspaper page next to it, and correct any OCR errors in the BIO file. 
 
-It is VERY important NOT to correct any historical spelling variation (i.e. normalization), but only to transcribe what can be really seen on the newspaper page! 
+It is VERY important NOT to correct any historical spelling variation (i.e. normalization), but only to transcribe text in the exact same way it is printed on the newspaper page. 
 
 Before:
 ```
@@ -51,9 +51,9 @@ Schriftsteller O
 
 ### Sentence splits
 
-In order to optimize the performance of the classifier, in the initial testing, sentences with many OCR errors, but few or none named entities, were stripped from the BIO file. Unfortunately, since a rather simple procedure has been used for filtering the sentences (basically splitting up sentences whenever a full-stop is encountered), this had the negative side-effect that in some cases parts of a sentence are now missing in the BIO file (when a full-stop is encountered within a sentence, e.g. due to abbreviations). Many NER systems use sentence position of a named entity as a feature in the training, which is why it is important to have full sentences in the BIO file.
+For optimization of the performance of the binary classifier, sentences with many OCR errors, but few or none named entities, were stripped from the BIO file. A simple procedure has been used for filtering the sentences, including splitting up sentences whenever a full-stop is encountered. This has the negative side-effect that in some cases parts of a sentence may be missing in the BIO file (when a full-stop is encountered within a sentence, e.g. due to abbreviations). Many NER systems use sentence position as a feature in the training, so the full sentences should be in the BIO file.
 
-Thus, whenever you encounter that parts of a sentence from the newspaper text are indeed missing in the BIO file, complete the sentence by adding the missing words to the BIO file, one per line, followed by the corresponding NER tags. 
+Therefore, whenever you find that parts of a sentence from the newspaper text are missing in the BIO file, complete the sentence by adding the missing words to the BIO file, one per line, followed by their corresponding NER tags. 
 
 Before:
 ```
@@ -77,9 +77,9 @@ anwesend. O
 
 ### Hyphenation
 
-While NER systems and parsers have some mechanism to deal with hyphens, it increases complexity of the training, and in some cases even requires additional pre-processing. It is therefore desirable to remove any hyphenation from the BIO file, even in cases where the hyphens were in the original text. 
+While NER systems and parsers can in principle deal with hyphenation, it increases complexity of the training, and in some cases requires additional pre-processing. It is therefore desirable to remove any hyphenation from the BIO file, even in those cases where the hyphens occur in the printed text. 
 
-Take particular care to update the NER tags when required after removing the hyphens!
+Take particular care to update the NER tags when required after removing any hyphens!
 
 Before:
 ```
@@ -93,7 +93,7 @@ Deutschland B-LOC
 
 ### Missing named entity tags
 
-While the texts were carefully annotated, only one run by one annotator per text was done. So there can be named entities in the BIO files which are either a) not tagged at all, or b) tagged, but with the wrong category or c) only partially tagged. In those cases, the missing NER tags must be added.
+While the texts were carefully annotated, only one run by one annotator per text was done. There may be named entities in the BIO files which are either a) not tagged at all, b) tagged, but in the wrong category or c) only partially tagged. In those cases, the missing NER tags should be added.
 
 Before:
 ```
@@ -124,7 +124,7 @@ anwesend. O
 
 ### Punctuation
 
-Currently, the BIO files contain punctuation in the same line as the words/tokens. Following the [CoNLL task standards](http://www.cnts.ua.ac.be/conll2003/ner/), this should be split into separate lines.
+Currently, the BIO files contain punctuation on the same line with words. Following the [CoNLL task](http://www.cnts.ua.ac.be/conll2003/ner/), they should be split into separate lines.
 
 Before:
 ```
