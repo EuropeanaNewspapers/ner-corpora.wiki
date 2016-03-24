@@ -6,6 +6,8 @@ This page allows tracking the progress of the [corpus cleanup](https://github.co
 
 * enp_de.bio
     * ~~L000001 - L002000]~~
+* enp_fr.bio
+    * ~~L000001 - L082493]~~
 
 ### [OCR errors](https://github.com/EuropeanaNewspapers/ner-corpora/wiki/Corpus-cleanup#ocr-errors)
 
