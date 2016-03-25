@@ -67,7 +67,8 @@ anwesend O
 After:
 ```
 Der O
-Auftraggeber, O
+Auftraggeber O
+, O
 Dr O
 . O
 Guiseppe B-PER
