@@ -61,18 +61,21 @@ Guiseppe B-PER
 Guardini I-BER
 war O
 ebenfalls O
-anwesend. O
+anwesend O
+. O
 ```
 After:
 ```
 Der O
 Auftraggeber, O
-Dr. O
+Dr O
+. O
 Guiseppe B-PER
 Guardini I-BER
 war O
 ebenfalls O
-anwesend. O
+anwesend O
+. O
 ```
 
 ### Hyphenation
@@ -98,28 +101,34 @@ While the texts were carefully annotated, only one run by one annotator per text
 Before:
 ```
 Der O
-Auftraggeber, O
-Dr. O
+Auftraggeber O
+, O
+Dr O
+. O
 Guiseppe B-PER
 Guardini O
 war O
 ebenfalls O
 in O
 Rom O
-anwesend. O
+anwesend O
+. O
 ```
 After:
 ```
 Der O
-Auftraggeber, O
-Dr. O
+Auftraggeber O
+, O
+Dr O
+. O
 Guiseppe B-PER
 Guardini I-PER
 war O
 ebenfalls O
 in O
 Rom B-LOC
-anwesend. O
+anwesend O
+. O
 ```
 
 ### Punctuation
