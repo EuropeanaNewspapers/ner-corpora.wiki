@@ -35,7 +35,7 @@ This page allows tracking the progress of the [corpus cleanup](https://github.co
 
 ### Other
 
-* fix use of B-/I- in compliance with CoNLL conventions
+* fix use of B-/I- in compliance with [CoNLL convention](http://www.cnts.ua.ac.be/conll2003/ner/)
 * ~~replace B/I-LIEU with B/I-LOC and B/I-PERS with B/I-PER in French corpus~~
 * ~~assemble basic metadata (titles, issues, dates)~~
 * ~~harmonize files and directories~~
