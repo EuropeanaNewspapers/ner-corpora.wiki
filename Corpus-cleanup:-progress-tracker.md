@@ -43,3 +43,4 @@ This page allows tracking the progress of the [corpus cleanup](https://github.co
 * ~~harmonize files and directories~~
 * ~~remove unnecessary 'POS' tags (reduces file size considerably)~~
 * ~~remove metadata noise and empty files (0 bytes)~~
+* ~~consistently use spaces instead of tabs~~
