@@ -32,6 +32,8 @@ This page allows tracking the progress of the [corpus cleanup](https://github.co
 ### [Punctuation](https://github.com/EuropeanaNewspapers/ner-corpora/wiki/Corpus-cleanup#punctuation)
 
 * ~~enp_fr.bio~~
+* enp_de.bio
+    * ~~L000001 - L005000]~~
 
 ### Other
 
