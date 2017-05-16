@@ -1,4 +1,4 @@
-#How-to corpus cleanup
+# How-to corpus cleanup
 
 *Caveat:   
 This is the simple, yet cumbersome, approach that I've been following so far. There are probably many better, more automated, or different ways to do this, or ones that fit better to your way of working. Suggestions for improvements to this workflow are therefore very welcome!*
