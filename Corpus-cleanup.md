@@ -4,7 +4,7 @@
 This is the simple, yet cumbersome, approach that I've been following so far. There are probably many better, more automated, or different ways to do this, or ones that fit better to your way of working. Suggestions for improvements to this workflow are therefore very welcome!*
 
 ### Background
-Due to the way the corpora were initially constructed, some additional cleanup is required to really leverage the full potential of the data. Below is a list of known issues with the data, and how to rectify them.
+Due to the way the corpora were initially constructed, some additional work is needed to clean up and improve the quality of the data. Below is a list of known issues and ways to possibly to rectify them.
 * [Metadata](https://github.com/EuropeanaNewspapers/ner-corpora/wiki/Corpus-cleanup#metadata)
 * [OCR errors](https://github.com/EuropeanaNewspapers/ner-corpora/wiki/Corpus-cleanup#ocr-errors)
 * [Sentence splits](https://github.com/EuropeanaNewspapers/ner-corpora/wiki/Corpus-cleanup#sentence-splits)
@@ -12,11 +12,11 @@ Due to the way the corpora were initially constructed, some additional cleanup i
 * [Missing named entity tags](https://github.com/EuropeanaNewspapers/ner-corpora/wiki/Corpus-cleanup#missing-named-entity-tags)
 * [Punctuation](https://github.com/EuropeanaNewspapers/ner-corpora/wiki/Corpus-cleanup#punctuation)
 
-If you care to help out, please [fork this repository](https://help.github.com/articles/fork-a-repo/), and [issue a pull request](https://help.github.com/articles/using-pull-requests/) for any changes made!
-You can keep informed about the [progress being made](https://github.com/EuropeanaNewspapers/ner-corpora/wiki/Corpus-cleanup:-progress-tracker) too.
+If you care to help out, please [fork this repository](https://help.github.com/articles/fork-a-repo/), and [issue a pull request](https://help.github.com/articles/using-pull-requests/) with your changes.
+You can stay updated on [progress](https://github.com/EuropeanaNewspapers/ner-corpora/wiki/Corpus-cleanup:-progress-tracker) too.
 
 ### Metadata
-There is absolutely zero metadata in the BIO files. Yet, it would be very helpful to know the titles, issues, dates of publication etc. of the source articles that the BIO files were derived from. Even better would be a mapping of tokens in the BIO file to the digital presentation of the newspaper page. For this, I've come up with a [Markdown sheet for each BIO file](https://github.com/EuropeanaNewspapers/ner-corpora/blob/master/enp_nl.bio/enp_nl.md), currently having the following format:
+There is no metadata in the BIO files. Yet, it would be very helpful to know the titles, issues, dates of publication etc. of the source articles that the BIO files were derived from. Even better would be a mapping of tokens in the BIO file to the digital presentation of the newspaper page. For this, I've come up with a [Markdown sheet for each BIO file](https://github.com/EuropeanaNewspapers/ner-corpora/blob/master/enp_nl.bio/enp_nl.md), currently having the following format:
 ```
 [L000123 - L000456] Lines of the BIO file
 Newspaper Title, Date of issue (DD-MM-YYYY), file identifier (if available)
