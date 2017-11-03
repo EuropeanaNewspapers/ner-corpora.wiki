@@ -1,4 +1,4 @@
 ### Questions/edge cases
 
-"Duce" - tag as B-PER?
+"Duce" - tag as `B-PER`?
 
